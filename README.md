@@ -120,8 +120,20 @@ const prima = {
 ## GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamwisnu99&show_icons=true&hide_border=true&bg_color=00000000&title_color=2563EB&icon_color=2563EB&text_color=64748B&ring_color=2563EB" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamwisnu99&layout=compact&hide_border=true&bg_color=00000000&title_color=2563EB&text_color=64748B" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamwisnu99&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamwisnu99&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamwisnu99&theme=default" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamwisnu99&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamwisnu99&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamwisnu99&theme=default" alt="Top Languages" />
+  </picture>
+</div>
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=iamwisnu99&hide_border=true&background=00000000&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=64748B&dates=64748B&currStreakNum=2563EB&sideNums=64748B" alt="GitHub Streak" />
 </div>
 </div>
 
