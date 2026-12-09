@@ -8,6 +8,8 @@ I build practical software that businesses actually rely on — from custom web 
 
 I am the founder of **PT Primadev Digital Technology** in Indonesia, where I spend my days architecting clean interfaces, hardening payment webhooks, locking down cloud databases, and politely explaining to browsers why they should render what I meant instead of what I typed.
 
+</div>
+
 ```js
 const prima = {
   handle: "@iamwisnu99",
@@ -27,7 +29,11 @@ const prima = {
 
 ---
 
+<div align="center">
+  
 ## Selected Products & Work
+
+</div>
 
 | Product                                                     | What It Does                                                                                                                                       | Stack                                 |
 | :---------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------ |
@@ -40,7 +46,11 @@ const prima = {
 
 ---
 
+<div align="center">
+
 ## Tech Stack
+
+</div>
 
 <table>
   <tr>
@@ -92,7 +102,11 @@ const prima = {
 
 ---
 
+<div align="center">
+  
 ## Engineering Principles
+
+</div>
 
 - **Design with restraint.** No unnecessary neon glows, no gratuitous gradients, and definitely no fake "AI-powered" badges on a regular dropdown menu.
 - **Security is not a post-launch DLC.** Server-side price lookups, strict CSP headers, constant-time webhook signature verification, and fail-closed admin gates come standard.
@@ -101,13 +115,14 @@ const prima = {
 
 ---
 
+<div align="center">
+  
 ## GitHub Overview
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamwisnu99&show_icons=true&hide_border=true&bg_color=00000000&title_color=2563EB&icon_color=2563EB&text_color=64748B&ring_color=2563EB" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamwisnu99&layout=compact&hide_border=true&bg_color=00000000&title_color=2563EB&text_color=64748B" alt="Top Languages" />
 </div>
+</div>
 
 ---
-
-<div align="center">
