@@ -1,95 +1,113 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Halo%2C+saya+%5BPrima+Wisnu%5D+%F0%9F%91%8B;%5BStart%2FFresh%5D;Membangun+hal+keren+dengan+kode" alt="Typing SVG" />
+---
 
-**Proyek ibarat ngerakit pesawat pas lagi terbang: nggak tau cara mendaratnya gimana, tapi yang penting semua lampu indikatornya warna hijau.**
+## About Me
 
-![Profile Views](https://komarev.com/ghpvc/?username=iamwisnu99E&label=Profile+Views&color=2f81f7&style=flat-square)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/therealwisnu)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:primawisnu99@gmail.com.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://primawisnu.my.id)
+I build practical software that businesses actually rely on — from custom web platforms and automated digital licensing engines to native Android POS apps and cross-platform mobile experiences.
 
-</div>
+I am the founder of **PT Primadev Digital Technology** in Indonesia, where I spend my days architecting clean interfaces, hardening payment webhooks, locking down cloud databases, and politely explaining to browsers why they should render what I meant instead of what I typed.
+
+```js
+const prima = {
+  handle: "@iamwisnu99",
+  role: "Founder & Full-Stack Software Engineer",
+  company: "PT Primadev Digital Technology",
+  basedIn: "Indonesia (UTC+7)",
+  currentlyBuilding: [
+    "Primadev Store | 24/7 automated software licensing & payment infrastructure",
+    "Custom web apps, Android business utilities, and cross-platform mobile products"
+  ],
+  dailyDrivers: ["Next.js", "React", "Node.js", "Android", "Flutter", "Firebase"],
+  securityPhilosophy: "Trust no client payload. Verify every webhook. Fail closed.",
+  naturalEnemies: ["Case-sensitive OpenGraph types", "Unescaped user input", "Deployments on Friday night"],
+  status: "Shipping features and fixing bugs I swore did not exist yesterday"
+};
+```
 
 ---
 
-## 👨‍💻 Tentang Saya
+## Selected Products & Work
 
-- 📍 Berbasis di **[Banyumas, Indonesia]**
-- 🔭 Saat ini sedang mengerjakan **[Cineva]**
-- 🌱 Sedang mendalami **[Flutter, Next JS, dan Kotlin]**
-- 🤝 Terbuka untuk kolaborasi di **[Portofolio, Android Native dan Otomatiasasi]**
-- 💬 Tanya saya soal **[Flutter, Next JS, Kotlin, dan bahasa yang berhubungan dengan ANdroid Native.]**
-
----
-
-## 🛠️ Tech Stack
-
-**Bahasa Pemrograman**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend & Database**
- 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools & DevOps**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-> 💡 Hapus badge yang bukan keahlianmu. Cari badge lain di [shields.io](https://shields.io) atau [skillicons.dev](https://skillicons.dev).
+| Product                                                     | What It Does                                                                                                                                       | Stack                                 |
+| :---------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------ |
+| [**Primadev Digital Technology**](https://primadev.id) | Official company platform for custom web development, mobile apps, and business systems.                                                           | Next.js · React · Node.js           |
+| [**Primadev Store**](https://store.primadev.id)        | Automated digital software store with real-time Midtrans Core API payments (QRIS, VA, E-Wallet, 3-D Secure Card) and instant license key delivery. | Next.js · Firebase Admin · Midtrans |
+| **Kasir Q**                                           | Android POS and cashier application with sales cart, financial reporting, and Bluetooth thermal receipt printing.                                  | Android · Firebase                   |
+| **Struk App**                                         | Lightweight Android utility built for fast, structured receipt generation on mobile devices.                                                       | Android · Thermal Print              |
+| **WA Direct**                                         | Productivity tool for messaging without saving contacts, complete with international country codes and QR generation.                              | Android · Multi-Language             |
+| **Cineva**                                            | Cross-platform movie and series discovery app focused on clean design and smooth everyday performance.                                             | Flutter · Dart · Next.js            |
 
 ---
 
-## 📊 GitHub Stats
+## Tech Stack
+
+<table>
+  <tr>
+    <td width="190"><strong>Frontend & Web</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/HTML5_%26_CSS3-0F172A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5 & CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Mobile</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Android-0F172A?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
+      <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=42A5F5" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Cloud</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Payments & Security</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Midtrans_Core_API-0F172A?style=flat-square&logo=contactlesspayment&logoColor=38BDF8" alt="Midtrans Core API" />
+      <img src="https://img.shields.io/badge/3--D_Secure-0F172A?style=flat-square&logo=securityscorecard&logoColor=22C55E" alt="3-D Secure" />
+      <img src="https://img.shields.io/badge/CSP_%26_Webhook_HMAC-0F172A?style=flat-square&logo=letsencrypt&logoColor=60A5FA" alt="CSP & Webhook Verification" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Workflow</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/VS_Code-0F172A?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Android_Studio-0F172A?style=flat-square&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Engineering Principles
+
+- **Design with restraint.** No unnecessary neon glows, no gratuitous gradients, and definitely no fake "AI-powered" badges on a regular dropdown menu.
+- **Security is not a post-launch DLC.** Server-side price lookups, strict CSP headers, constant-time webhook signature verification, and fail-closed admin gates come standard.
+- **Automate the boring parts.** If a customer pays at 3 AM, the system verifies the transaction, generates the license, sends the PDF invoice, and lets me keep sleeping.
+- **Ship, measure, refine.** "It works on my machine" is a fun sentence, not a deployment strategy.
+
+---
+
+## GitHub Overview
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=iamwisnu99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamwisnu99&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com/?user=iamwisnu99&theme=tokyonight&hide_border=true" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamwisnu99&show_icons=true&hide_border=true&bg_color=00000000&title_color=2563EB&icon_color=2563EB&text_color=64748B&ring_color=2563EB" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamwisnu99&layout=compact&hide_border=true&bg_color=00000000&title_color=2563EB&text_color=64748B" alt="Top Languages" />
 </div>
 
 ---
 
-## 🚀 Proyek Unggulan
-
 <div align="center">
-
-| Proyek | Deskripsi | Teknologi |
-| :--- | :--- | :--- |
-| [**Cineva Stream**](https://github.com/iamwisnu99/Cineva) | Deskripsi singkat: Aplikasi Android streaming Film dan TV Series secara gratis namun dengan ketentuan hukum yang berlaku | `Flutter` `Dart` |
-| [**Primadev**](https://github.com/iamwisnu99/primadev-new) | Deskripsi singkat: Projek profil perusahaan pribadi dengan tampilan yang elegan agar para client atau publik lebih athu soal perusahaan pribadi saya. | `Next JS` `React` |
-| [**Primadev Store**](https://github.com/iamwisnu99/primadev-store) | Deskripsi singkat: Website lisensi toko untuk aplikasi buatan perusahaan pribadi yang digunakan untuk memebeli dan memeperpanjang lisnesni penggunaaan aplikasi | `Next.js` `React` |
-
-</div>
-
----
-
-## 📫 Mari Terhubung
-
-Punya ide, proyek, atau sekadar ingin ngobrol soal teknologi? Silakan hubungi saya lewat:
-
-- 💼 LinkedIn: [Prima Wisnu Abror Azmi](https://linkedin.com/in/therealwisnu)
-- 📧 Email: [primawisnu99@gmail.com](mailto:primawisnu99@gmail.com)
-- 🌐 Website: [primawisnu.my.id](https://primawisnu.my.id)
-
-<div align="center">
-
-<sub>⭐ Kalau ada repo yang berguna, jangan ragu kasih bintang. ⭐</sub>
-
-</div>
